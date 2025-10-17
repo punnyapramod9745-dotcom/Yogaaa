@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Breathe & Bloom</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+    <nav class="yoga-nav">
+        <div class="container">
+            <div class="logo">
+                <h1>Breathe & Bloom</h1>
+                <p>Nurture your mind, body, and soul</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="poses.html">Yoga Poses</a></li>
+                <li><a href="timings.html">Class Timings</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="login.html" class="nav-cta">Login or Sign Up</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <section class="contact-section">
+            <div class="container">
+                <h2>Contact Our Studio</h2>
+                <p class="tagline">We'd love to hear from you. Reach out via email, phone, or visit us!</p>
+                
+                <div class="contact-content-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Yenepoya Institute of Arts, Science, Commerce and Management<br>Balmatta, Mangalore</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@breatheandbloom.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Studio Hours</h3>
+                                <p>Mon - Fri: 5:30 AM - 8:30 PM</p>
+                                <p>Sat: 7:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <div id="contactFormContent">
+                            <h3>Send us a Message</h3>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn interactive-btn">Submit Inquiry <i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                        <div id="contactSuccessMessage" class="success-message" style="display: none; padding: 40px 20px;">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out to Breathe & Bloom. We have received your inquiry and will respond within 24 hours.</p>
+                            <a href="index.html" class="btn interactive-btn" style="margin-top: 20px;">Return to Home</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <h3>Find Us Here</h3>
+                    [Interactive Map Placeholder of Yenepoya Institute, Balmatta]
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Breathe & Bloom. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

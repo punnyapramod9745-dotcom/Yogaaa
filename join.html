@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Now - Breathe & Bloom</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="yoga-nav">
+            <div class="container">
+                <div class="logo">
+                    <h1>Breathe & Bloom</h1>
+                    <p>Nurture your mind, body, and soul</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="poses.html">Yoga Poses</a></li>
+                    <li><a href="timings.html">Class Timings</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="nav-cta">Login or Sign Up</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="join-section">
+            <div class="container">
+                <h2>Join Our Yoga Community</h2>
+                <p class="tagline">Start your journey to holistic well-being today</p>
+                
+                
+
+                <div class="registration-form">
+                    <form id="registrationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age</label>
+                                <input type="number" id="age" name="age" min="5" max="100" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender" name="gender" required>
+                                    <option value="">Select</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="experience">Your Yoga Experience</label>
+                            <select id="experience" name="experience" required>
+                                <option value="">Select your experience level</option>
+                                <option value="beginner">I'm completely new to yoga</option>
+                                <option value="intermediate">I've practiced yoga before</option>
+                                <option value="advanced">I'm experienced with yoga</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group goal-selection">
+                            <label><strong>Choose Your Goal</strong> <i class="fas fa-bullseye"></i></label>
+                            <p class="form-hint">Tell us what you want to achieve, and we'll suggest a class!</p>
+                            <div class="class-options">
+                                <div class="class-option">
+                                    <input type="radio" id="flexibility" name="classGoal" value="flexibility" required>
+                                    <label for="flexibility">
+                                        <h4><i class="fas fa-hand-sparkles"></i> Flexibility & Gentle Movement</h4>
+                                        <p>Ideal for beginners or those seeking slow, deep stretches and relaxation (Hatha, Restorative).</p>
+                                    </label>
+                                </div>
+                                <div class="class-option">
+                                    <input type="radio" id="flow" name="classGoal" value="flow">
+                                    <label for="flow">
+                                        <h4><i class="fas fa-wind"></i> Dynamic Flow & Mindfulness</h4>
+                                        <p>For a moving meditation that connects breath to movement and builds stamina (Vinyasa Flow).</p>
+                                    </label>
+                                </div>
+                                <div class="class-option">
+                                    <input type="radio" id="strength" name="classGoal" value="strength">
+                                    <label for="strength">
+                                        <h4><i class="fas fa-dumbbell"></i> Strength & Cardio Fitness</h4>
+                                        <p>A fast-paced, challenging practice focused on building muscle and internal heat (Power Yoga).</p>
+                                    </label>
+                                </div>
+                                <div class="class-option">
+                                    <input type="radio" id="recovery" name="classGoal" value="recovery">
+                                    <label for="recovery">
+                                        <h4><i class="fas fa-bed"></i> Stress Relief & Deep Recovery</h4>
+                                        <p>Slow-paced, supported poses to calm the nervous system and aid joint health (Yin, Restorative).</p>
+                                    </label>
+                                </div>
+                                <div class="class-option">
+                                    <input type="radio" id="mobility" name="classGoal" value="mobility">
+                                    <label for="mobility">
+                                        <h4><i class="fas fa-chair"></i> Mobility & Supported Practice</h4>
+                                        <p>Gentle movements using a chair for support, perfect for seniors or limited mobility (Chair Yoga).</p>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Any health concerns or special requirements? (Optional)</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Let us know about any injuries, health conditions, or special needs so we can better assist you."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group terms-checkbox">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the <a href="#">terms and conditions</a></label>
+                        </div>
+                        
+                        <button type="submit" class="btn interactive-btn">Book Now <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+                
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Booking Successful!</h3>
+                    <p>Thank you for joining Breathe & Bloom. We have received your registration and will contact you soon with further details.</p>
+                    <a href="index.html" class="btn">Return to Home</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Breathe & Bloom. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
